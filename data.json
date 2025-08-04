@@ -1,0 +1,15 @@
+{
+  "workouts": {
+    "weight_loss": ["Jumping Jacks - 3 mins", "Burpees - 10 reps", "Mountain Climbers - 30 secs"],
+    "muscle_gain": ["Push-ups - 15 reps", "Squats - 20 reps", "Lunges - 15 reps each leg"]
+  },
+  "diet": {
+    "weight_loss": "Eat veggies, lean protein, drink water. Avoid sugar.",
+    "muscle_gain": "Increase protein intake with eggs, chicken, and beans."
+  },
+  "motivation": [
+    "Stay consistent, results will follow!",
+    "Every step counts, keep going!",
+    "Push harder than yesterday!"
+  ]
+}
